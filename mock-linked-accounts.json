@@ -1,0 +1,71 @@
+{
+  "pocketAccounts": [
+    {
+      "id": 101,
+      "accountId": 1001,
+      "accountType": "SAVINGS",
+      "accountNumber": "SA-001001",
+      "accountName": "Primary Savings",
+      "currency": "USD",
+      "currencyCode": "USD",
+      "accountBalance": 5400.00,
+      "openingDate": "2023-06-15",
+      "isPISP": false,
+      "externalId": null
+    },
+    {
+      "id": 102,
+      "accountId": 2002,
+      "accountType": "LOANS",
+      "accountNumber": "LN-002002",
+      "accountName": "Education Loan",
+      "currency": "USD",
+      "currencyCode": "USD",
+      "accountBalance": -12000.00,
+      "openingDate": "2024-01-20",
+      "isPISP": false,
+      "externalId": "EXT-EDU-2024"
+    },
+    {
+      "id": 103,
+      "accountId": 3003,
+      "accountType": "SHARES",
+      "accountNumber": "SH-003003",
+      "accountName": "Community Shares",
+      "currency": "USD",
+      "currencyCode": "USD",
+      "accountBalance": 800.00,
+      "openingDate": "2024-03-01",
+      "isPISP": false,
+      "externalId": null
+    },
+    {
+      "id": 104,
+      "accountId": 4004,
+      "accountType": "SAVINGS",
+      "accountNumber": "SA-004004",
+      "accountName": "Emergency Fund",
+      "currency": "USD",
+      "currencyCode": "USD",
+      "accountBalance": 2500.00,
+      "openingDate": "2024-11-01",
+      "isPISP": false,
+      "externalId": null
+    },
+    {
+      "id": 105,
+      "accountId": 5005,
+      "accountType": "SHARES",
+      "accountNumber": "SH-005005",
+      "accountName": "Agri Investment Shares",
+      "currency": "USD",
+      "currencyCode": "USD",
+      "accountBalance": 1500.00,
+      "openingDate": "2025-02-10",
+      "isPISP": false,
+      "externalId": null
+    }
+  ],
+  "aggregatedBalance": -1800.00,
+  "totalAccounts": 5
+}
